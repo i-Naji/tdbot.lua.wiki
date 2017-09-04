@@ -1,8 +1,9 @@
-Checks authentication code. Works only when getAuthState returns authStateWaitCode. Returns authStateWaitPassword or authStateOk on success.
-
+Checks authentication code
 ```lua
 checkAuthCode(code, first_name, last_name)
 ```
+ Works only when `getAuthState` returns `authStateWaitCode`. Returns `authStateWaitPassword` or `authStateOk` on success.
+
 Option | Description
 --- | ---
 `code` |  Verification code from SMS, Telegram message, phone call or flash call
