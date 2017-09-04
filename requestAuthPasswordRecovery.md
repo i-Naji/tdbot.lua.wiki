@@ -1,4 +1,5 @@
-Requests to send password recovery code to email. Works only when getAuthState returns authStateWaitPassword. Returns authStateWaitPassword on success
+Requests to send password recovery code to email.
 ```lua
 requestAuthPasswordRecovery()
 ```
+Works only when `getAuthState` returns `authStateWaitPassword` and Returns `authStateWaitPassword` on success
